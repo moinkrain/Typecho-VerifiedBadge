@@ -50,3 +50,10 @@ VerifiedBadge is a Typecho plugin designed for user verification and identity ba
 | Maximum Icon Size | 512 KB |
 
 Deactivating the plugin preserves existing badge data and uploaded icons.
+
+## License
+This project is licensed under the GNU General Public
+License, version 2 or (at your option) any later version
+(GPL-2.0-or-later).
+
+See [LICENSE](./LICENSE) for details.
